@@ -1,0 +1,37 @@
+{
+  "epochs": 100,
+  "batch": 16,
+  "note": "Phase 2: modern baselines on GRDDC2020 (Japan), seed 0",
+  "jobs": [
+    {
+      "name": "yolov5nu_grddc_s0",
+      "weights": "yolov5nu.pt",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "yolov9t_grddc_s0",
+      "weights": "yolov9t.pt",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "yolov10n_grddc_s0",
+      "weights": "yolov10n.pt",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "yolo11n_grddc_s0",
+      "weights": "yolo11n.pt",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "yolov3tinyu_grddc_s0",
+      "weights": "yolov3-tinyu.pt",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    }
+  ]
+}

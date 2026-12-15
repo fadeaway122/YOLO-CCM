@@ -1,0 +1,55 @@
+{
+  "epochs": 100,
+  "batch": 16,
+  "note": "Phase 1: GRDDC2020 (Japan) ablation + modern baselines, seed 0",
+  "jobs": [
+    {
+      "name": "base_grddc_s0",
+      "cfg": "cfg/yolov8n-base.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "c_grddc_s0",
+      "cfg": "cfg/yolov8n-c.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "cg_grddc_s0",
+      "cfg": "cfg/yolov8n-cg.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "m_grddc_s0",
+      "cfg": "cfg/yolov8n-m.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "cc_grddc_s0",
+      "cfg": "cfg/yolov8n-cc.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "cm_grddc_s0",
+      "cfg": "cfg/yolov8n-cm.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "cgm_grddc_s0",
+      "cfg": "cfg/yolov8n-cgm.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    },
+    {
+      "name": "ccm_grddc_s0",
+      "cfg": "cfg/yolov8n-ccm.yaml",
+      "data": "data/grddc2020/grddc2020.yaml",
+      "seed": 0
+    }
+  ]
+}

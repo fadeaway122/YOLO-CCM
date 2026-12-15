@@ -1,0 +1,14 @@
+{
+  "epochs": 100,
+  "batch": 16,
+  "note": "Seed statistics first (baseline variance is large), then modern baseline and RDD2022",
+  "jobs": [
+    {"name": "base_grddc_s2", "cfg": "cfg/yolov8n-base.yaml", "data": "data/grddc2020/grddc2020.yaml", "seed": 2},
+    {"name": "m_grddc_s2", "cfg": "cfg/yolov8n-m.yaml", "data": "data/grddc2020/grddc2020.yaml", "seed": 2},
+    {"name": "yolo11n_grddc_s0", "weights": "yolo11n.pt", "data": "data/grddc2020/grddc2020.yaml", "seed": 0},
+    {"name": "base_rdd2022_s0", "cfg": "cfg/yolov8n-base.yaml", "data": "data/rdd2022_china/rdd2022_china.yaml", "seed": 0},
+    {"name": "ccm_rdd2022_s0", "cfg": "cfg/yolov8n-ccm.yaml", "data": "data/rdd2022_china/rdd2022_china.yaml", "seed": 0},
+    {"name": "m_rdd2022_s0", "cfg": "cfg/yolov8n-m.yaml", "data": "data/rdd2022_china/rdd2022_china.yaml", "seed": 0},
+    {"name": "ccm_grddc_s1", "cfg": "cfg/yolov8n-ccm.yaml", "data": "data/grddc2020/grddc2020.yaml", "seed": 1}
+  ]
+}

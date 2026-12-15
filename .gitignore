@@ -1,0 +1,22 @@
+# data / experiments
+data/
+runs/
+runs_cross/
+results/
+logs/
+*.pt
+*.pth
+*.onnx
+*.npy
+*.jpg
+*.png
+*.zip
+*.tar.gz
+.yolo/
+pylibs/
+tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+汇总_实验数据/
+yolo-ccm-code/

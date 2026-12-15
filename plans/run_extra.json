@@ -1,0 +1,9 @@
+{
+  "epochs": 100,
+  "batch": 16,
+  "note": "Extra controls: equal-capacity baseline (width 0.19) and a second seed for the equal-capacity comparison",
+  "jobs": [
+    {"name": "base_w19_grddc_s0", "cfg": "cfg/yolov8n-w19.yaml", "data": "data/grddc2020/grddc2020.yaml", "seed": 0},
+    {"name": "base_w19_grddc_s1", "cfg": "cfg/yolov8n-w19.yaml", "data": "data/grddc2020/grddc2020.yaml", "seed": 1}
+  ]
+}
